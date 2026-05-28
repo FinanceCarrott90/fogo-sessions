@@ -103,7 +103,7 @@ catalog:
   stylelint-config-standard-scss: ^17.0.0
   swr: ^2.4.1
   thread-stream: ^4.0.0
-  turbo: ^2.9.6
+  turbo: ^2.9.14
   typescript: ^6.0.2
   uuid: ^13.0.0
   vercel: ^51.5.0
